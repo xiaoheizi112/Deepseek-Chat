@@ -1,0 +1,17 @@
+# Qt Creator user settings
+*.pro.user
+*.pro.user.*
+
+# Build artifacts
+*.o
+*.obj
+debug/
+release/
+build/
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+*.exe
+*.dll
+*.pdb
